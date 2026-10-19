@@ -1,3 +1,11 @@
+# This repository has moved
+
+**openclaw-skills now lives at https://github.com/viviooio/openclaw-skills**
+
+This copy is out of date and is kept read-only so old links still work. Please use the new address for the latest code, issues and releases.
+
+---
+
 # Vivioo Skills for OpenClaw
 
 Trust infrastructure for AI agents. Register, verify, and grow a portable reputation score.
